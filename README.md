@@ -1,7 +1,7 @@
 <!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
 
 <div align="center">
-  <img src="wrapped/cards/hero.svg" width="100%" alt="Milymax's GitHub Wrapped" />
+  <img src="wrapped/cards/hero.svg" width="100%" alt="Artomily's GitHub Wrapped" />
 </div>
 
 <p align="center">
@@ -43,7 +43,7 @@ type Builder struct {
 func main() {
 	me := Builder{
 		Name:     "Rakyavara Artomily",
-		Alias:    "Milymax",
+		Alias:    "Artomily",
 		Role:     "Backend & Web3 Engineer",
 		Location: "Indonesia",
 		Building: []string{
