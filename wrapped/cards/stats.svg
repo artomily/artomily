@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-label="GitHub stats this year">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0B1A"/><stop offset="1" stop-color="#151036"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+</defs>
+<rect width="1000" height="510" rx="22" fill="url(#bg)"/>
+<rect width="1000" height="510" rx="22" fill="url(#grid)"/>
+<rect x="0.5" y="0.5" width="999" height="509" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<style>
+</style>
+
+<text x="56" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#22D3EE">THIS YEAR IN NUMBERS</text>
+<g class="fade" style="animation-delay:0.00s"><rect x="56" y="90" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="76" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Contributions</text>
+<text x="76" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">3,658</text>
+<text x="76" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">in 2026</text></g><g class="fade" style="animation-delay:0.08s"><rect x="354" y="90" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="374" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Current streak</text>
+<text x="374" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">3d</text>
+<text x="374" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">longest 15d</text></g><g class="fade" style="animation-delay:0.16s"><rect x="652" y="90" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="672" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Best month</text>
+<text x="672" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">Jun</text>
+<text x="672" y="182" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">1,538 contributions</text></g><g class="fade" style="animation-delay:0.24s"><rect x="56" y="210" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="76" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Best day</text>
+<text x="76" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">563</text>
+<text x="76" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">Jun 20</text></g><g class="fade" style="animation-delay:0.32s"><rect x="354" y="210" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="374" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Active days</text>
+<text x="374" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">246</text>
+<text x="374" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">favourite: Saturday</text></g><g class="fade" style="animation-delay:0.40s"><rect x="652" y="210" width="282" height="104" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+<text x="672" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8E8AB8">Stars earned</text>
+<text x="672" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">2</text>
+<text x="672" y="302" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6F6B9A">69 public repos</text></g>
+<g class="fade" style="animation-delay:0.48s"><text x="56" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#22D3EE">TOP LANGUAGES</text><rect x="56.0" y="390" width="387.4" height="12" rx="3" fill="#3178c6"/><rect x="445.4" y="390" width="56.3" height="12" rx="3" fill="#f1e05a"/><rect x="503.7" y="390" width="54.3" height="12" rx="3" fill="#AA6746"/><rect x="560.0" y="390" width="13.9" height="12" rx="3" fill="#663399"/><rect x="575.8" y="390" width="8.3" height="12" rx="3" fill="#4F5D95"/><circle cx="62" cy="432" r="5" fill="#3178c6"/><text x="74" y="437" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">TypeScript <tspan fill="#6F6B9A">69.5%</tspan></text><circle cx="252" cy="432" r="5" fill="#f1e05a"/><text x="264" y="437" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">JavaScript <tspan fill="#6F6B9A">10.4%</tspan></text><circle cx="442" cy="432" r="5" fill="#AA6746"/><text x="454" y="437" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">Solidity <tspan fill="#6F6B9A">10.0%</tspan></text><circle cx="62" cy="456" r="5" fill="#663399"/><text x="74" y="461" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">CSS <tspan fill="#6F6B9A">2.8%</tspan></text><circle cx="252" cy="456" r="5" fill="#4F5D95"/><text x="264" y="461" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">PHP <tspan fill="#6F6B9A">1.8%</tspan></text></g>
+<g class="fade" style="animation-delay:0.56s">
+<rect x="656" y="358" width="288" height="120" rx="14" fill="url(#ac)" fill-opacity="0.16" stroke="#7C5CFF" stroke-opacity="0.5"/>
+<text x="676" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#22D3EE">CODING PERSONALITY</text>
+<text x="676" y="424" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#fff">The Weekend Hacker</text>
+<text x="676" y="454" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C9C6E8">Saturdays are for shipping.</text></g>
+</svg>

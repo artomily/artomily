@@ -1,11 +1,7 @@
+<!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
+
 <div align="center">
-
-[![Hello World, I'm Milymax!](assets/header.gif)](https://github.com/artomily)
-
-# Rakyavara Artomily
-
-**Backend & Web3 Engineer** · *Payment Rails · Risk Automation · AI Agents*
-
+  <img src="wrapped/cards/hero.svg" width="100%" alt="Milymax's GitHub Wrapped" />
 </div>
 
 <p align="center">
@@ -16,10 +12,11 @@
 </p>
 
 <div align="center">
-  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics" />
-  <img src="./profile/top-langs.svg" width="49%" alt="Top languages" />
+  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
   <br /><br />
-  <img src="https://streak-stats.demolab.com?user=artomily&theme=transparent&hide_border=true" width="80%" alt="GitHub contribution streak" />
+  <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
+  <br /><br />
+  <img src="wrapped/cards/career.svg" width="100%" alt="Journey so far: Base, Arbitrum, Stellar, MetaMask" />
 </div>
 
 <br />
@@ -29,26 +26,28 @@
 <br>
 
 ```ts
-const milymax = {
+type Engineer = {
+  name: string;
+  role: string;
+  basedIn: string;
+  focus: string[];
+  motto: string;
+};
+
+const me: Engineer = {
   name: "Rakyavara Artomily",
   role: "Backend & Web3 Engineer",
   basedIn: "Indonesia",
-  motto: "Focus on the solution, not the problem",
-  builds: [
-    "Payment infrastructure & x402 rails",
+  focus: [
+    "Payment rails & x402",
     "Autonomous onchain AI agents",
     "Risk & liquidation automation",
     "Smart contracts (Solidity, Soroban)",
   ],
-  proofOfWork: [
-    "Winner — Base Onchain Summer Hackathon",
-    "Selected Founder — Arbitrum Founder House Singapore 2026",
-    "Grant Recipient — Stellar Community Fund",
-    "Finalist — MetaMask Dev Cook Off",
-  ],
-} as const;
+  motto: "Focus on the solution, not the problem",
+};
 
-console.log(`Hello, World! I'm ${milymax.name}`);
+console.log(`Hello, World! I'm ${me.name}`);
 ```
 
 </details>
@@ -66,10 +65,8 @@ console.log(`Hello, World! I'm ${milymax.name}`);
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </details>
 
@@ -83,7 +80,6 @@ console.log(`Hello, World! I'm ${milymax.name}`);
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
 
 </details>
 
@@ -91,13 +87,12 @@ console.log(`Hello, World! I'm ${milymax.name}`);
 <summary><b>⛓️ Web3 & Payments</b></summary>
 <br>
 
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Base](https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)
 ![BNB Chain](https://img.shields.io/badge/BNB_Chain-F0B90B?style=for-the-badge&logo=binance&logoColor=white)
 ![Stellar](https://img.shields.io/badge/Stellar-7D00FF?style=for-the-badge&logo=stellar&logoColor=white)
 ![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)
 ![viem](https://img.shields.io/badge/viem-1E1E20?style=for-the-badge&logo=ethereum&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-1E1E20?style=for-the-badge&logo=ethereum&logoColor=white)
+![x402](https://img.shields.io/badge/x402-1E1E20?style=for-the-badge&logo=ethereum&logoColor=white)
 
 </details>
 
@@ -110,43 +105,8 @@ console.log(`Hello, World! I'm ${milymax.name}`);
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </details>
 
 </details>
-
-<details open>
-<summary><b>Featured projects</b></summary>
-<br>
-
-| Project | What it does | Stack |
-|:---|:---|:---|
-| **[Jatah AI](https://github.com/artomily/jatah-ai)** | x402 payment layer for AI models — pay-per-request access with hard budget caps and time-based passes. | Node.js · x402 · TypeScript |
-| **[xFlame](https://github.com/artomily/xflame)** | Stellar/Soroban auto-split vault with email onboarding and a seedless UX. | Soroban · React · Stellar |
-| **[Regent](https://github.com/artomily/regent)** | You give the mandate, Regent executes — an autonomous onchain agent. | TypeScript · AI Agents |
-| **[Lumbung](https://github.com/artomily/lumbung)** | Autonomous AI treasurer running a protocol's money on Arc (Tameion Agents Hackathon). | TypeScript · Circle · Arc |
-| **[Contrarian](https://github.com/artomily/contrarian)** | AI agent that challenges every onchain decision before it becomes a transaction. | TypeScript · AI Agents |
-| **[Doman](https://github.com/artomily/doman)** | Community-powered security & decision engine for Base — scan before you send. | TypeScript · Solidity · Base |
-| **[Tabir](https://github.com/artomily/tabir)** | Chainlink CRE workflow for confidential liquidation protection on ETH/USDC positions. | Chainlink CRE · JavaScript |
-| **[SecStock](https://github.com/artomily/secstock)** | Stress-tests tokenized-stock collateral against Monday opening gaps on BNB Chain. | TypeScript · BNB Chain |
-| **[VaraSocial](https://github.com/artomily/varasocial)** | Web4 social platform that rewards honesty over virality. | TypeScript · Web3 |
-
-</details>
-
-<details>
-<summary><b>Contribution activity</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/artomily/artomily/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/artomily/artomily/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/artomily/artomily/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</details>
-
-<br />
-
-<p align="center"><i>Building from Indonesia. Engineering for the world.</i></p>

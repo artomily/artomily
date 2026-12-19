@@ -1,0 +1,16 @@
+{
+  "user": "artomily",
+  "name": "Rakyavara Artomily",
+  "handle": "Milymax",
+  "tagline": "Backend & Web3 Engineer · Payment Rails · Risk Automation · AI Agents",
+  "location": "Indonesia",
+  "accent": "#7C5CFF",
+  "accent2": "#22D3EE",
+  "journey": [
+    { "when": "2026", "title": "Selected Founder", "where": "Arbitrum Founder House Singapore" },
+    { "when": "Grant", "title": "Grant Recipient", "where": "Stellar Community Fund" },
+    { "when": "Winner", "title": "1st Place", "where": "Base Onchain Summer Hackathon" },
+    { "when": "Finalist", "title": "Finalist", "where": "MetaMask Dev Cook Off" },
+    { "when": "Now", "title": "Builder", "where": "Payment rails & onchain AI agents" }
+  ]
+}
