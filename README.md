@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/rakyavara-artomily"><b>LinkedIn</b></a> ·
   <a href="https://x.com/rakaalts"><b>X</b></a> ·
   <a href="https://github.com/artomily?tab=repositories"><b>Repos</b></a> ·
-  <a href="mailto:hello@artomily.my.id"><b>Email</b></a>
+  <a href="mailto:vararakya@gmail.com"><b>Email</b></a>
 </p>
 
 <div align="center">
