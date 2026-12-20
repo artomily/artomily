@@ -9,23 +9,46 @@
 .fill{transform-box:fill-box;transform-origin:0 50%;animation:m-fill 1.1s cubic-bezier(.16,.9,.3,1) backwards}
 .fade{animation:m-fade .5s ease-out backwards}
 .spin{transform-box:fill-box;transform-origin:50% 50%;animation:m-pop .65s cubic-bezier(.34,1.5,.6,1) backwards,m-twinkle 3.2s ease-in-out 1.2s infinite}
+.rot{transform-box:fill-box;transform-origin:50% 50%;animation:m-rot 24s linear infinite}
+.tw{transform-box:fill-box;transform-origin:50% 50%;animation:m-tw 2.6s ease-in-out infinite}
+.fl{animation:m-fl 6s ease-in-out infinite}
+.sh{animation:m-sh 4.8s ease-in-out infinite}
+.bar{animation-name:m-baro}
+.fillo{transform-box:fill-box;transform-origin:0 50%;animation:m-fillo 1s cubic-bezier(.16,.9,.3,1) backwards}
+.draw{stroke-dasharray:1;animation:m-draw 1s cubic-bezier(.65,0,.35,1) backwards}
+.pulse{transform-box:fill-box;transform-origin:50% 50%;animation:m-pulse 2.4s ease-out 1.6s infinite}
+.beat{transform-box:fill-box;transform-origin:50% 50%;animation:m-beat 2.4s ease-in-out 1.6s infinite}
+.cur{animation:m-cur 1.1s steps(1) infinite}
+.cnt{animation:m-cnt 1.2s cubic-bezier(.2,.7,.3,1) backwards}
+@keyframes m-rot{to{transform:rotate(360deg)}}
+@keyframes m-tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+@keyframes m-fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes m-sh{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes m-baro{0%{transform:scaleY(0)}70%{transform:scaleY(1.12)}85%{transform:scaleY(.97)}100%{transform:scaleY(1)}}
+@keyframes m-fillo{0%{transform:scaleX(0)}70%{transform:scaleX(1.05)}85%{transform:scaleX(.99)}100%{transform:scaleX(1)}}
+@keyframes m-draw{0%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
+@keyframes m-pulse{0%{opacity:.7;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.35,1.7)}}
+@keyframes m-beat{0%,100%{transform:scale(1)}12%{transform:scale(1.08)}24%{transform:scale(1)}}
+@keyframes m-cur{0%{fill-opacity:1}50%{fill-opacity:0}}
 @keyframes m-up{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes m-pop{0%{opacity:0;transform:scale(.55) rotate(-8deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
 @keyframes m-bar{0%{transform:scaleY(0)}100%{transform:scaleY(1)}}
 @keyframes m-fill{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes m-cnt{0%{transform:translateY(var(--d))}100%{transform:translateY(0)}}
 @keyframes m-fade{0%{opacity:0}100%{opacity:1}}
 @keyframes m-twinkle{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(.82) rotate(45deg)}}
-@media (prefers-reduced-motion:reduce){.up,.pop,.bar,.fill,.fade,.spin{animation:none}}</style>
+@media (prefers-reduced-motion:reduce){.up,.pop,.bar,.fill,.fade,.spin,.rot,.tw,.fl,.sh,.fillo,.draw,.pulse,.beat,.cur,.cnt{animation:none}}</style>
 <defs><clipPath id="c"><rect width="880" height="460" rx="32"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="880" height="460" fill="#121212"/>
 <rect x="32.0" y="28" width="156.8" height="4" rx="2" fill="#3a3a3a"/><g class="fill" style="animation-delay:0.15s"><rect x="32.0" y="28" width="156.8" height="4" rx="2" fill="#F4F1EA"/></g><rect x="196.8" y="28" width="156.8" height="4" rx="2" fill="#3a3a3a"/><rect x="361.6" y="28" width="156.8" height="4" rx="2" fill="#3a3a3a"/><rect x="526.4" y="28" width="156.8" height="4" rx="2" fill="#3a3a3a"/><rect x="691.2" y="28" width="156.8" height="4" rx="2" fill="#3a3a3a"/>
-<g class="pop" style="animation-delay:0.20s"><circle cx="742" cy="168" r="134" fill="#C8F25A"/></g>
-<g class="pop" style="animation-delay:0.40s"><rect x="578" y="252" width="132" height="132" rx="26" fill="#4A12F0" transform="rotate(-11 644 318)"/></g>
-<g class="pop" style="animation-delay:0.55s"><circle cx="826" cy="436" r="128" fill="#F47FA8"/></g>
-<g class="spin" style="animation-delay:0.80s"><path d="M818 252C822.08 281.92 822.08 281.92 852 286C822.08 290.08 822.08 290.08 818 320C813.92 290.08 813.92 290.08 784 286C813.92 281.92 813.92 281.92 818 252Z" fill="#F4F1EA"/></g>
+<g class="fl" style="animation-duration:7s"><g class="pop" style="animation-delay:0.20s"><circle cx="742" cy="168" r="134" fill="#C8F25A"/></g></g>
+<g class="fl" style="animation-duration:5.5s;animation-delay:-2s"><g class="pop" style="animation-delay:0.40s"><rect x="578" y="252" width="132" height="132" rx="26" fill="#4A12F0" transform="rotate(-11 644 318)"/></g></g>
+<g class="fl" style="animation-duration:8s;animation-delay:-4s"><g class="pop" style="animation-delay:0.55s"><circle cx="826" cy="436" r="128" fill="#F47FA8"/></g></g>
+<g class="rot"><g class="spin" style="animation-delay:0.80s"><path d="M818 252C822.08 281.92 822.08 281.92 852 286C822.08 290.08 822.08 290.08 818 320C813.92 290.08 813.92 290.08 784 286C813.92 281.92 813.92 281.92 818 252Z" fill="#F4F1EA"/></g></g>
+<g class="tw" style="animation-delay:0s"><path d="M560 101C561.08 108.92 561.08 108.92 569 110C561.08 111.08 561.08 111.08 560 119C558.92 111.08 558.92 111.08 551 110C558.92 108.92 558.92 108.92 560 101Z" fill="#C8F25A"/></g><g class="tw" style="animation-delay:0.9s"><path d="M870 53C870.84 59.16 870.84 59.16 877 60C870.84 60.84 870.84 60.84 870 67C869.16 60.84 869.16 60.84 863 60C869.16 59.16 869.16 59.16 870 53Z" fill="#F4F1EA"/></g><g class="tw" style="animation-delay:1.7s"><path d="M470 228C470.96 235.04 470.96 235.04 478 236C470.96 236.96 470.96 236.96 470 244C469.04 236.96 469.04 236.96 462 236C469.04 235.04 469.04 235.04 470 228Z" fill="#F47FA8"/></g>
 <g class="up" style="animation-delay:0.00s"><text x="48" y="92" font-family="JB, monospace" font-weight="500" font-size="14" letter-spacing="1.6" fill="#C8F25A" >GITHUB WRAPPED · @ARTOMILY</text></g>
 <g class="up" style="animation-delay:0.10s"><text x="44" y="190" font-family="BG, sans-serif" font-weight="800" font-size="92" letter-spacing="-3.2" fill="#F4F1EA" >Artomily’s</text></g>
 <g class="up" style="animation-delay:0.22s"><text x="44" y="280" font-family="BG, sans-serif" font-weight="800" font-size="92" letter-spacing="-3.2" fill="#C8F25A" >2026</text></g>
-<g class="up" style="animation-delay:0.34s"><text x="44" y="370" font-family="BG, sans-serif" font-weight="800" font-size="92" letter-spacing="-3.2" fill="#F4F1EA" >Wrapped</text></g>
+<g class="up" style="animation-delay:0.34s"><text x="44" y="370" font-family="BG, sans-serif" font-weight="800" font-size="92" letter-spacing="-3.2" fill="#F4F1EA" >Wrapped<tspan class="cur" fill="#C8F25A">_</tspan></text></g>
 <g class="up" style="animation-delay:0.50s"><text x="48" y="420" font-family="BG, sans-serif" font-weight="600" font-size="20" fill="#D8D5CD" >Backend &amp; Web3 Engineer. Payment rails &amp; AI agents, Indonesia.</text></g>
 </g></svg>
