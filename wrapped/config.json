@@ -26,5 +26,11 @@
       "name": "Webkitin",
       "role": "Product engineering studio"
     }
+  ],
+  "hideRepos": [
+    "celudo"
+  ],
+  "pinTop": [
+    "petung-ai"
   ]
 }

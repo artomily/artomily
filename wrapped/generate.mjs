@@ -59,7 +59,7 @@ for (const r of repos) for (const e of r.languages.edges) langMap[e.node.name] =
 const langSum = Object.values(langMap).reduce((a, b) => a + b, 0) || 1;
 const langs = Object.entries(langMap).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([name, s]) => ({ name, pct: Math.round((s / langSum) * 100) }));
 // public repos only, so private repo names never leak into the card
-const topRepos = cc.commitContributionsByRepository.filter((r) => !r.repository.isPrivate && r.repository.name !== cfg.user).slice(0, 4);
+const topRepos = cc.commitContributionsByRepository.filter((r) => !r.repository.isPrivate && r.repository.name !== cfg.user && !(cfg.hideRepos || []).includes(r.repository.name)).sort((a, b) => (cfg.pinTop || []).includes(b.repository.name) - (cfg.pinTop || []).includes(a.repository.name)).slice(0, 4);
 
 const weekendShare = (byWd[0] + byWd[6]) / Math.max(total, 1);
 const perDay = total / Math.max(active, 1);
